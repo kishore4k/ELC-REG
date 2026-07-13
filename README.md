@@ -1,2 +1,0 @@
-# ELC-REG
-EVENT REG
