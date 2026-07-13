@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ELC YouthTalk 2.0 - Speak. Inspire. Empower.">
+  <title>YouthTalk 2.0 | ELC</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  
+  <!-- Intro Splash Screen -->
+  <div id="intro-splash">
+    <div class="intro-logo">
+      <img src="logo.jpeg" alt="ELC Logo" onerror="this.style.display='none'">
+    </div>
+    <div class="intro-text">ELC YOUTH TALK 2.0</div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="bg-overlay"></div>
+  <canvas id="particles"></canvas>
+  
+  <!-- Main Container -->
+  <div class="container" id="main-container">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="section active">
+      <div class="logo-container">
+        <img src="logo.jpeg" alt="ELC Logo" class="main-logo" onerror="this.style.display='none'">
+      </div>
+      
+      <div class="hero-content">
+        <div class="glitch-wrapper">
+          <h1 class="hero-title glitch" data-text="YOUTHTALK 2.0">YOUTHTALK 2.0</h1>
+        </div>
+        <p class="hero-subtitle">
+          <span id="typed-text"></span><span class="cursor">|</span>
+        </p>
+      </div>
+
+      <div class="event-cards">
+        <div class="info-card" data-aos="fade-up">
+          <div class="card-icon">📅</div>
+          <div class="card-label">DATE</div>
+          <div class="card-value">17 July 2026</div>
+        </div>
+        <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon">⏰</div>
+          <div class="card-label">TIME</div>
+          <div class="card-value">10:00 AM - 4:30 PM</div>
+        </div>
+        <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon">🏛️</div>
+          <div class="card-label">VENUE</div>
+          <div class="card-value">Auditorium</div>
+        </div>
+        <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-icon">🎓</div>
+          <div class="card-label">ELIGIBILITY</div>
+          <div class="card-value">UG & PG Students</div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="mouse"></div>
+        <p>Scroll to explore</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="rounds-section">
+        <div class="section-header">
+          <h2 class="section-title">Event Structure</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="rounds-display">
+          <div class="round-item">
+            <div class="round-number">01</div>
+            <div class="round-label">INITIAL ROUND</div>
+          </div>
+          <div class="rounds-divider">→</div>
+          <div class="round-item">
+            <div class="round-number">02</div>
+            <div class="round-label">FINAL ROUND</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics" class="section">
+      <div class="section-header">
+        <h2 class="section-title">17 SDG Topics</h2>
+        <div class="title-underline"></div>
+        <button id="download-btn" class="download-btn">
+          <span class="btn-icon">📥</span>
+          <span>Download PDF</span>
+        </button>
+      </div>
+
+      <div class="topics-box">
+        <div class="topic-item">01. No Poverty</div>
+        <div class="topic-item">02. Zero Hunger</div>
+        <div class="topic-item">03. Good Health</div>
+        <div class="topic-item">04. Quality Education</div>
+        <div class="topic-item">05. Gender Equality</div>
+        <div class="topic-item">06. Clean Water</div>
+        <div class="topic-item">07. Clean Energy</div>
+        <div class="topic-item">08. Economic Growth</div>
+        <div class="topic-item">09. Industry & Innovation</div>
+        <div class="topic-item">10. Reduced Inequalities</div>
+        <div class="topic-item">11. Sustainable Cities</div>
+        <div class="topic-item">12. Responsible Consumption</div>
+        <div class="topic-item">13. Climate Action</div>
+        <div class="topic-item">14. Life Below Water</div>
+        <div class="topic-item">15. Life on Land</div>
+        <div class="topic-item">16. Peace & Justice</div>
+        <div class="topic-item">17. Partnerships for the Goals</div>
+      </div>
+    </section>
+
+    <!-- Register Section -->
+    <section id="register" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Ready to Begin?</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="guidelines-box">
+        <h3>📌 Guidelines</h3>
+        <ul>
+          <li>Choose a single topic from the 17 SDG topics listed above</li>
+          <li>Prepare structured speech points for 2-3 minutes</li>
+          <li>Report on 17th July 2026 at 10:00 a.m. sharp</li>
+        </ul>
+      </div>
+
+      <div class="cta-buttons">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeX3elm0nOb7IksRcsGkcCQvAtmzuEI761ectU1A_ZYgaTccg/viewform?usp=publish-editor" target="_blank" class="cta-btn primary">
+          <span>Free Registration</span>
+          <span class="btn-icon">🚀</span>
+        </a>
+        
+        <a href="tel:+919443424052" class="cta-btn secondary">
+          <span class="btn-icon">📞</span>
+          <div class="contact-info">
+            <span class="contact-label">Contact Us</span>
+            <span class="contact-detail">ELC PRESIDENT | +91 94434 24052</span>
+          </div>
+        </a>
+      </div>
+
+      <footer class="footer">
+        <p>Organized by English Literary Club, Mailam Engineering College</p>
+        <p class="watermark">youthtalk2.0@elc</p>
+      </footer>
+    </section>
+
+  </div>
+
+  <!-- Hidden PDF Template -->
+  <div id="pdf-container" style="display: none;">
+    <div id="pdf-content" style="padding: 40px; background: #fff; color: #000; font-family: Arial, sans-serif; min-height: 1000px;">
+      <div style="text-align: center; margin-bottom: 30px; border-bottom: 3px solid #FFD700; padding-bottom: 20px;">
+        <h1 style="color: #1a1a1a; font-size: 36px; margin: 0;">ELC YOUTHTALK 2.0</h1>
+        <h2 style="color: #FFD700; font-size: 24px; margin: 10px 0;">17 SDG TOPICS</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 40px;">
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>01.</strong> No Poverty</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>02.</strong> Zero Hunger</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>03.</strong> Good Health</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>04.</strong> Quality Education</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>05.</strong> Gender Equality</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>06.</strong> Clean Water</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>07.</strong> Clean Energy</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>08.</strong> Economic Growth</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>09.</strong> Industry & Innovation</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>10.</strong> Reduced Inequalities</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>11.</strong> Sustainable Cities</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>12.</strong> Responsible Consumption</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>13.</strong> Climate Action</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>14.</strong> Life Below Water</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>15.</strong> Life on Land</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700;"><strong>16.</strong> Peace & Justice</div>
+        <div style="padding: 12px; border-left: 4px solid #FFD700; grid-column: 1/-1;"><strong>17.</strong> Partnerships for the Goals</div>
+      </div>
+      <div style="background: #f9f9f9; padding: 25px; border: 2px solid #FFD700; border-radius: 8px;">
+        <h3 style="color: #1a1a1a; margin-bottom: 15px;">📌 Instructions</h3>
+        <ul style="line-height: 1.8; color: #333;">
+          <li>Choose a single topic from the 17 SDG topics listed above.</li>
+          <li>Prepare structured speech points for a duration of 2-3 minutes.</li>
+          <li>Report to the venue on <strong>17th July 2026 at 10:00 a.m. sharp</strong>.</li>
+        </ul>
+        <h3 style="color: #1a1a1a; margin: 20px 0 10px;">📞 Contact Us</h3>
+        <p style="font-weight: bold; color: #FFD700; margin: 0;">ELC PRESIDENT | +91 94434 24052</p>
+        <p style="color: #666; font-size: 12px; margin-top: 10px;">youthtalk2.0@elc</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
